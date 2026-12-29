@@ -14,31 +14,6 @@ The conclusion hasn't changed: the model is never the hard part. Everything arou
 
 ## Selected Work
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/system-map-dark.svg">
-    <img src="./assets/system-map-light.svg" alt="Five layers and the projects in each: control plane (EnterOS), skills and runtime (Agent-Skills-Hunter, Auto-Evolution), evidence (ASX Investigation Agent), evaluation (PersonaBench, LLM-Eval-Doc-Skill), edge and silicon (FengYu)" width="100%">
-  </picture>
-</p>
-
-**[EnterOS](https://github.com/EnterOS-AI/enter-os-core)** · co-founder, with Hongming Wang · <sub>Go · Next.js · Python</sub><br/>
-An operating system for agent teams. Claude Code, Codex, Hermes and OpenClaw run behind one workspace contract, and the org chart decides delegation, approvals and memory access. Source-available under BSL 1.1.
-
-**[ASX Investigation Agent](https://github.com/MavCui/ASX-Investigation-Agent)** · <sub>Python · FastAPI · React · Gemini</sub><br/>
-Explains unusual moves in Australian equities. Source documents are frozen by SHA-256 before the model reads them, and every published claim must resolve to one. When the evidence falls short, it abstains.
-
-**[Agent-Skills-Hunter](https://github.com/MavCui/Agent-Skills-Hunter)** · ![stars](https://img.shields.io/github/stars/MavCui/Agent-Skills-Hunter?style=flat-square&label=stars&color=1F5C3A)<br/>
-47 curated agent skills in one repository, with a CLI that switches each one on or off per IDE. CI checks the structure of every skill.
-
-**[PersonaBench](https://github.com/MavCui/LLM-Personification-Eval)** · <sub>Python · FastAPI · React</sub><br/>
-Tests whether a companion model remembers the user or only sounds like it does. Three separate models play the user, the subject and the judge; the result is one memory index with the evidence attached.
-
-**[FengYu 风御](https://github.com/MavCui/nvidia-dpu-cybersec-defense-system)** · 2025 NVIDIA DPU Hackathon champion, with Zeke and Yan Yang · <sub>PyTorch · Flask · DOCA</sub><br/>
-Network defense designed for BlueField DPUs. Rules and an LSTM score traffic together, and the result selects a defense strategy. The public demo runs on simulated telemetry, so you can try it without the hardware.
-
-**[Code-2-Video-Lab](https://github.com/MavCui/Code-2-Video-Lab)** · [live site](https://mavcui.github.io/Code-2-Video-Lab/) · <sub>Astro</sub><br/>
-A searchable gallery of video made with code. Every entry links to its original source and says what the author left unstated.
-
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/covers/ASX-Investigation-Agent.webp" alt="ASX Investigation Agent: a magnifying glass over rock strata" width="100%"></a></td>
@@ -285,6 +260,8 @@ President, Google Developer Group UNSW · Founder & Executive President, UCS
 | [Blog-Color-Skill](https://github.com/MavCui/Blog-Color-Skill) | Turns an article into an editorial cover |
 | [ppt-skill-gallary](https://github.com/MavCui/ppt-skill-gallary) | Presentation skills with HTML, PDF and PNG output |
 | **Applied AI** | |
+| [EnterOS](https://github.com/EnterOS-AI/enter-os-core) | Operating system for agent teams · co-founder, with Hongming Wang |
+| [Code-2-Video-Lab](https://github.com/MavCui/Code-2-Video-Lab) | Searchable gallery of video made with code · [live site](https://mavcui.github.io/Code-2-Video-Lab/) |
 | [CircuitMind.AI](https://github.com/MavCui/CircuitMind.AI) | Hand-drawn sketch to circuit design with Gemini · [demo](https://circuitmind-ai.vercel.app) |
 | [weekly.ai](https://github.com/MavCui/weekly.ai) | AI product radar with written scoring rules · [demo](https://weekly-ai-hub.vercel.app) |
 | [AutoCliper.AI](https://github.com/MavCui/AutoCliper.AI) | Long interviews to short clips with Chinese subtitles |

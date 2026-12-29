@@ -14,31 +14,6 @@
 
 ## 代表项目
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/system-map-zh-dark.svg">
-    <img src="./assets/system-map-zh-light.svg" alt="五个层次及对应项目：控制平面 EnterOS，技能与运行时 Agent-Skills-Hunter 和 Auto-Evolution，证据 ASX Investigation Agent，评测 PersonaBench 和 LLM-Eval-Doc-Skill，边缘与芯片 风御" width="100%">
-  </picture>
-</p>
-
-**[EnterOS](https://github.com/EnterOS-AI/enter-os-core)** · 联合创始人，与 Hongming Wang 共同创立 · <sub>Go · Next.js · Python</sub><br/>
-面向 Agent 团队的操作系统。Claude Code、Codex、Hermes 和 OpenClaw 运行在同一套工作区契约之后，委派、审批和记忆权限都由组织架构决定。源码以 BSL 1.1 许可开放。
-
-**[ASX Investigation Agent](https://github.com/MavCui/ASX-Investigation-Agent)** · <sub>Python · FastAPI · React · Gemini</sub><br/>
-解释澳股的异常波动。原始材料先按 SHA-256 冻结，再交给模型阅读；每条对外结论都必须对应到其中一份。证据不足时，它会弃答。
-
-**[Agent-Skills-Hunter](https://github.com/MavCui/Agent-Skills-Hunter)** · ![stars](https://img.shields.io/github/stars/MavCui/Agent-Skills-Hunter?style=flat-square&label=stars&color=1F5C3A)<br/>
-一个仓库收录 47 个 Agent Skill，并提供 CLI，可以按 IDE 单独启用或停用。每个 Skill 的结构都由 CI 校验。
-
-**[PersonaBench](https://github.com/MavCui/LLM-Personification-Eval)** · <sub>Python · FastAPI · React</sub><br/>
-检验陪伴类模型是真的记得用户，还是只是听起来记得。用户、被测模型和裁判由三个独立模型担任，最终给出一个记忆指数，并附上证据。
-
-**[风御 FengYu](https://github.com/MavCui/nvidia-dpu-cybersec-defense-system)** · 2025 NVIDIA DPU 黑客松冠军，与 Zeke、Yan Yang 合作 · <sub>PyTorch · Flask · DOCA</sub><br/>
-为 BlueField DPU 设计的网络防御系统。规则与 LSTM 共同为流量打分，再据此选择防御策略。公开演示使用模拟遥测数据，没有硬件也能运行。
-
-**[Code-2-Video-Lab](https://github.com/MavCui/Code-2-Video-Lab)** · [在线站点](https://mavcui.github.io/Code-2-Video-Lab/) · <sub>Astro</sub><br/>
-可检索的代码生成视频展厅。每个条目都能回到原始来源，作者没有说明的部分也会标出来。
-
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/covers/ASX-Investigation-Agent.webp" alt="ASX Investigation Agent: a magnifying glass over rock strata" width="100%"></a></td>
