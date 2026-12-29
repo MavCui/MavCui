@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Maverick Cui — 字节跳动 AI 解决方案架构师" width="100%">
-  </picture>
+  <img src="./assets/cover-zh.webp" alt="Maverick Cui，字节跳动 AI 解决方案架构师：一座拱门，拱心石是红色" width="100%">
 </p>
 
 <p align="right"><a href="./README.md">English</a> · <b>简体中文</b></p>
@@ -44,12 +41,16 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/work/asx.png" alt="ASX Investigation Agent：一次录制的 BHP 案例" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/MavCui/nvidia-dpu-cybersec-defense-system"><img src="./assets/work/fengyu.png" alt="风御：模拟 DDoS，风险评分升至 100" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/covers/ASX-Investigation-Agent.webp" alt="ASX Investigation Agent: a magnifying glass over rock strata" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/Agent-Skills-Hunter"><img src="./assets/covers/Agent-Skills-Hunter-zh.webp" alt="Agent Skills Hunter：一串蓝色钥匙，其中一把是珊瑚色" width="100%"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>ASX Investigation Agent：一次录制的 BHP 案例</sub></td>
-    <td align="center"><sub>风御：模拟 DDoS，风险评分升至 100</sub></td>
+    <td width="50%"><a href="https://github.com/MavCui/LLM-Personification-Eval"><img src="./assets/covers/LLM-Personification-Eval-zh.webp" alt="PersonaBench：一条缎带系住的三张面具" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/nvidia-dpu-cybersec-defense-system"><img src="./assets/covers/nvidia-dpu-cybersec-defense-system.webp" alt="FengYu 风御: a folding screen holding back the wind" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/MavCui/Auto-Evolution-Agent-Skills"><img src="./assets/covers/Auto-Evolution-Agent-Skills-zh.webp" alt="Auto-Evolution：鹦鹉螺，最新的一格是珊瑚色" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/Career-OS"><img src="./assets/covers/Career-OS-zh.webp" alt="Career OS：红丝带串起的文件阶梯" width="100%"></a></td>
   </tr>
 </table>
 

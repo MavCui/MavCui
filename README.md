@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="Maverick Cui — AI Solution Architect at ByteDance" width="100%">
-  </picture>
+  <img src="./assets/cover.webp" alt="Maverick Cui, AI Solution Architect at ByteDance: a stone arch with a red keystone" width="100%">
 </p>
 
 <p align="right"><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></p>
@@ -44,12 +41,16 @@ A searchable gallery of video made with code. Every entry links to its original 
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/work/asx.png" alt="ASX Investigation Agent: a recorded BHP case" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/MavCui/nvidia-dpu-cybersec-defense-system"><img src="./assets/work/fengyu.png" alt="FengYu: simulated DDoS, risk score at 100" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/covers/ASX-Investigation-Agent.webp" alt="ASX Investigation Agent: a magnifying glass over rock strata" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/Agent-Skills-Hunter"><img src="./assets/covers/Agent-Skills-Hunter.webp" alt="Agent Skills Hunter: a ring of blue keys with one in coral" width="100%"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>ASX Investigation Agent: a recorded BHP case</sub></td>
-    <td align="center"><sub>FengYu: simulated DDoS, risk score at 100</sub></td>
+    <td width="50%"><a href="https://github.com/MavCui/LLM-Personification-Eval"><img src="./assets/covers/LLM-Personification-Eval.webp" alt="PersonaBench: three masks tied with one ribbon" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/nvidia-dpu-cybersec-defense-system"><img src="./assets/covers/nvidia-dpu-cybersec-defense-system.webp" alt="FengYu 风御: a folding screen holding back the wind" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/MavCui/Auto-Evolution-Agent-Skills"><img src="./assets/covers/Auto-Evolution-Agent-Skills.webp" alt="Auto-Evolution: a nautilus shell with its newest chamber in coral" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/Career-OS"><img src="./assets/covers/Career-OS.webp" alt="Career OS: a staircase of documents tied by a red ribbon" width="100%"></a></td>
   </tr>
 </table>
 
