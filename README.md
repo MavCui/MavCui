@@ -5,13 +5,60 @@
   </picture>
 </p>
 
+<p align="right"><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></p>
+
 **AI Solution Architect at ByteDance.** Founder before that.
 
-For four years I've worked on the unglamorous half of AI — agent runtimes, device memory, risk decisioning — at Baidu, Xiaomi and SAS. My own ventures have gone through Antler and other top-tier accelerators.
+Since 2023 I've worked on the unglamorous half of AI — agent runtimes, device memory, risk decisioning — at Baidu, Xiaomi and SAS. My own ventures have gone through Antler and other top-tier accelerators.
 
 The conclusion hasn't changed: the model is never the hard part. Everything around it is. That's what I build now for growth-stage AI companies — LLM, video and world-model workloads, from demo to deployed.
 
 ---
+
+## Selected Work
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/system-map-dark.svg">
+    <img src="./assets/system-map-light.svg" alt="Five layers and the projects in each: control plane (EnterOS), skills and runtime (Agent-Skills-Hunter, Auto-Evolution), evidence (ASX Investigation Agent), evaluation (PersonaBench, LLM-Eval-Doc-Skill), edge and silicon (FengYu)" width="100%">
+  </picture>
+</p>
+
+**[EnterOS](https://github.com/EnterOS-AI/enter-os-core)** · co-founder, with Hongming Wang · <sub>Go · Next.js · Python</sub><br/>
+An operating system for agent teams. Claude Code, Codex, Hermes and OpenClaw run behind one workspace contract, and the org chart decides delegation, approvals and memory access. Source-available under BSL 1.1.
+
+**[ASX Investigation Agent](https://github.com/MavCui/ASX-Investigation-Agent)** · <sub>Python · FastAPI · React · Gemini</sub><br/>
+Explains unusual moves in Australian equities. Source documents are frozen by SHA-256 before the model reads them, and every published claim must resolve to one. When the evidence falls short, it abstains.
+
+**[Agent-Skills-Hunter](https://github.com/MavCui/Agent-Skills-Hunter)** · ![stars](https://img.shields.io/github/stars/MavCui/Agent-Skills-Hunter?style=flat-square&label=stars&color=1F5C3A)<br/>
+47 curated agent skills in one repository, with a CLI that switches each one on or off per IDE. CI checks the structure of every skill.
+
+**[PersonaBench](https://github.com/MavCui/LLM-Personification-Eval)** · <sub>Python · FastAPI · React</sub><br/>
+Tests whether a companion model remembers the user or only sounds like it does. Three separate models play the user, the subject and the judge; the result is one memory index with the evidence attached.
+
+**[FengYu 风御](https://github.com/MavCui/nvidia-dpu-cybersec-defense-system)** · 2025 NVIDIA DPU Hackathon champion, with Zeke and Yan Yang · <sub>PyTorch · Flask · DOCA</sub><br/>
+Network defense designed for BlueField DPUs. Rules and an LSTM score traffic together, and the result selects a defense strategy. The public demo runs on simulated telemetry, so you can try it without the hardware.
+
+**[Code-2-Video-Lab](https://github.com/MavCui/Code-2-Video-Lab)** · [live site](https://mavcui.github.io/Code-2-Video-Lab/) · <sub>Astro</sub><br/>
+A searchable gallery of video made with code. Every entry links to its original source and says what the author left unstated.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/MavCui/ASX-Investigation-Agent"><img src="./assets/work/asx.png" alt="ASX Investigation Agent: a recorded BHP case" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/MavCui/nvidia-dpu-cybersec-defense-system"><img src="./assets/work/fengyu.png" alt="FengYu: simulated DDoS, risk score at 100" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>ASX Investigation Agent: a recorded BHP case</sub></td>
+    <td align="center"><sub>FengYu: simulated DDoS, risk score at 100</sub></td>
+  </tr>
+</table>
+
+## How I Build
+
+- **Permissions follow the organization.** Agent memory has `LOCAL`, `TEAM` and `GLOBAL` scopes, so sharing is a decision, not a side effect. → [EnterOS memory architecture](https://github.com/EnterOS-AI/enter-os-core/blob/main/docs/architecture/memory.md)
+- **The model selects; code decides what ships.** The reasoner picks from allowed assertion IDs, then deterministic checks cover timing, citations and confidence. → [ASX architecture](https://github.com/MavCui/ASX-Investigation-Agent/blob/main/docs/architecture.md)
+- **The judge stays out of the game.** The model that scores a conversation takes no part in it. → [PersonaBench judge](https://github.com/MavCui/LLM-Personification-Eval/blob/main/backend/services/judge_service_v2.py)
+- **An unrun test is reported as unrun.** Open release gates are published as `NOT_RUN`, next to the ones that passed. → [ASX release status](https://github.com/MavCui/ASX-Investigation-Agent/blob/main/docs/release-status.md)
 
 ## Experience
 
@@ -54,7 +101,7 @@ Australia's first AI credit-risk platform — feature engineering, model inferen
 ## Recognition
 
 **NVIDIA Hackathon** · three championships across two years · project owner<br/>
-<sub>风御 — edge AI network security on BlueField DPUs, closing the loop from detection to autonomous defense. And an AI-native org platform for overseas enterprises: control plane, persistent workspace, RSI self-evolution.</sub>
+<sub>[FengYu 风御](https://github.com/MavCui/nvidia-dpu-cybersec-defense-system) — edge AI network security on BlueField DPUs, closing the loop from detection to autonomous defense. And an AI-native org platform for overseas enterprises: control plane, persistent workspace, RSI self-evolution.</sub>
 
 **China International Innovation Competition 2025** · national gold · project owner<br/>
 <sub>Neurowear (patent) — on-device multimodal brain-health management, taking it from a single hospital check to continuous daily observation. DenseFormer-MoE on wearable signals, with long-horizon trend tracking and expert review.</sub>
@@ -69,13 +116,13 @@ Australia's first AI credit-risk platform — feature engineering, model inferen
   <tbody>
     <tr>
       <td width="210" valign="middle"><strong>Agent Architecture &amp; Infrastructure</strong></td>
-      <td><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/langgraph-color.svg" alt="LangGraph" title="LangGraph" width="32" height="32" />
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/langgraph-color-dark.svg"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/langgraph-color.svg" alt="LangGraph" title="LangGraph" width="32" height="32" /></picture>
         &nbsp;
         <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/langchain-color.svg" alt="LangChain" title="LangChain" width="32" height="32" />
         &nbsp;
         <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/llamaindex-color.svg" alt="LlamaIndex" title="LlamaIndex" width="32" height="32" />
         &nbsp;
-        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/mcp.svg" alt="Model Context Protocol" title="Model Context Protocol" width="32" height="32" /><br /><sub>LangGraph · LangChain · LlamaIndex · MCP · A2A</sub></td>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/mcp-dark.svg"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/mcp.svg" alt="Model Context Protocol" title="Model Context Protocol" width="32" height="32" /></picture><br /><sub>LangGraph · LangChain · LlamaIndex · MCP · A2A</sub></td>
     </tr>
     <tr>
       <td width="210" valign="middle"><strong>LLM Engineering &amp; Serving</strong></td>
@@ -162,7 +209,7 @@ Australia's first AI credit-risk platform — feature engineering, model inferen
     </tr>
     <tr>
       <td width="210" valign="middle"><strong>Models &amp; APIs</strong></td>
-      <td><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg" alt="OpenAI" title="OpenAI" width="32" height="32" />
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/openai-dark.svg"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg" alt="OpenAI" title="OpenAI" width="32" height="32" /></picture>
         &nbsp;
         <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg" alt="Claude" title="Claude" width="32" height="32" />
         &nbsp;
@@ -218,11 +265,44 @@ Australia's first AI credit-risk platform — feature engineering, model inferen
 **UNSW Sydney** · Bachelor of Computer Science · <sub>2023 – 2026</sub> · Excellence Scholarship<br/>
 President, Google Developer Group UNSW · Founder & Executive President, UCS
 
+## More Repositories
+
+<details>
+<summary><b>Agent skills, applied AI and earlier builds</b></summary>
+<br/>
+
+| Repository | What it does |
+|---|---|
+| **Agent skills** | |
+| [Auto-Evolution-Agent-Skills](https://github.com/MavCui/Auto-Evolution-Agent-Skills) | Records what an agent learned and turns repeated patterns into skills |
+| [Agent-Skill-Crafter](https://github.com/MavCui/Agent-Skill-Crafter) | Designs a skill's scope, workflow and gates before writing it |
+| [LLM-Eval-Doc-Skill](https://github.com/MavCui/LLM-Eval-Doc-Skill) | Evaluation plans and evidence audits for model decisions |
+| [Career-OS](https://github.com/MavCui/Career-OS) | Career preparation where every claim stays tied to evidence |
+| [Awesome-Blog](https://github.com/MavCui/Awesome-Blog) | Technical posts and research reports with citation checks |
+| [Awesome-VC](https://github.com/MavCui/Awesome-VC) | Deal-flow radar and diligence skills for early-stage investing |
+| [Super-Article](https://github.com/MavCui/Super-Article) | WeChat article workflow, from research to draft box |
+| [Blog-Color-Skill](https://github.com/MavCui/Blog-Color-Skill) | Turns an article into an editorial cover |
+| [ppt-skill-gallary](https://github.com/MavCui/ppt-skill-gallary) | Presentation skills with HTML, PDF and PNG output |
+| **Applied AI** | |
+| [CircuitMind.AI](https://github.com/MavCui/CircuitMind.AI) | Hand-drawn sketch to circuit design with Gemini · [demo](https://circuitmind-ai.vercel.app) |
+| [weekly.ai](https://github.com/MavCui/weekly.ai) | AI product radar with written scoring rules · [demo](https://weekly-ai-hub.vercel.app) |
+| [AutoCliper.AI](https://github.com/MavCui/AutoCliper.AI) | Long interviews to short clips with Chinese subtitles |
+| [Hackathon-Auto-Judge](https://github.com/MavCui/Hackathon-Auto-Judge) | Scores hackathon repositories with written reasons |
+| [Raddit-Market-Radar](https://github.com/MavCui/Raddit-Market-Radar) | Finds sales and product leads in Reddit discussions |
+| [Tentacle.AI](https://github.com/MavCui/Tentacle.AI) | X growth agent prototype that shows its reasoning and drafts before posting |
+| **Team projects and prototypes** | |
+| [Starfire-AgentTeam](https://github.com/MavCui/Starfire-AgentTeam) | Control plane for agent teams with mixed runtimes |
+| [SkinTech](https://github.com/MavCui/SkinTech-MultiAgent-Intelligent-Skin-Analysis-System) | Skin-analysis prototype with a talking digital human |
+| [au-mortgage-riskassess-pro](https://github.com/MavCui/au-mortgage-riskassess-pro) | Mortgage risk scorecard prototype for Australia |
+| [AlphaGuard](https://github.com/MavCui/AlphaGuard-AI-Stock-Prediction-System) | Plain-language trading rules with risk limits |
+
+</details>
+
 ---
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maverickcui"><img alt="LinkedIn" src="https://img.shields.io/badge/-maverickcui-1F5C3A?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/MavCui"><img alt="GitHub" src="https://img.shields.io/badge/-MavCui-1F5C3A?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://www.enteros.ai"><img alt="EnterOS" src="https://img.shields.io/badge/-enteros.ai-1F5C3A?style=flat-square"></a>
 </p>
 
 <p align="center"><sub>WeChat · <code>-MrCui-</code> — bring a question, or just come say hi.</sub></p>
