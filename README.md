@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/cover.webp" alt="Maverick Cui, AI Solution Architect at ByteDance: a stone arch with a red keystone" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" alt="Maverick Cui, AI Solution Architect at ByteDance. Do the hard things. The rewards follow." width="100%">
+  </picture>
 </p>
 
 <p align="right"><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></p>
